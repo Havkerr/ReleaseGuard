@@ -1,0 +1,16 @@
+{
+  "name": "critical-path-release-gate",
+  "version": "1.0.0",
+  "description": "Watches one critical user journey (checkout & payment on automationexercise.com) and produces a release-readiness verdict, enforced as a CI gate.",
+  "private": true,
+  "type": "commonjs",
+  "scripts": {
+    "test": "playwright test",
+    "test:critical": "playwright test",
+    "report": "playwright show-report"
+  },
+  "devDependencies": {
+    "@playwright/test": "^1.48.0",
+    "dotenv": "^16.4.5"
+  }
+}
